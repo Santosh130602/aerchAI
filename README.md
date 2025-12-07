@@ -40,7 +40,7 @@ npm install
 ### 2. Create `.env`
 
 ```env
-DATABASE_URL="postgresql://USER:PASSWORD@localhost:5432/aerchai"
+mongoURI="postgresql://USER:PASSWORD@localhost:5432/aerchai"
 
 # Email
 SENDGRID_API_KEY=your_sendgrid_key
