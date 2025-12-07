@@ -25,35 +25,9 @@ This repository contains the full-stack monorepo:
 
 ---
 
-## 📦 Monorepo Structure
 
-```
 
-aerchAI/
-│
-├── backend/
-│   ├── prisma/               # Prisma schema & migrations
-│   ├── src/
-│   │   ├── controllers/
-│   │   ├── services/
-│   │   ├── middlewares/
-│   │   ├── routes/
-│   │   ├── utils/
-│   │   └── uploads/         # LOCAL FILE STORAGE DIRECTORY
-│   └── README.md
-│
-├── frontend/
-│   ├── app/
-│   ├── components/
-│   ├── lib/
-│   ├── hooks/
-│   └── README.md
-│
-└── README.md
 
-````
-
----
 
 # ⚙️ Backend Setup
 

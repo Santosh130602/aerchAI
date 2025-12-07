@@ -60,13 +60,11 @@ export function DashboardLayout({ children, type }: DashboardLayoutProps) {
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-50">
-      {/* Background glow */}
       <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
         <div className="absolute -top-32 -left-24 h-64 w-64 rounded-full bg-emerald-500/25 blur-3xl" />
         <div className="absolute top-40 right-0 h-72 w-72 rounded-full bg-cyan-500/20 blur-3xl" />
       </div>
 
-      {/* Mobile top bar */}
       <header className="lg:hidden fixed top-0 left-0 right-0 z-40 flex h-14 items-center justify-between border-b border-slate-800 bg-slate-950/80 px-4 backdrop-blur-md">
         <div className="flex items-center gap-3">
           <Button
@@ -89,7 +87,6 @@ export function DashboardLayout({ children, type }: DashboardLayoutProps) {
         </span>
       </header>
 
-      {/* Sidebar */}
       <aside
         className={`
           fixed top-0 left-0 z-30 flex h-full w-64 flex-col border-r border-slate-800
@@ -98,7 +95,6 @@ export function DashboardLayout({ children, type }: DashboardLayoutProps) {
           ${sidebarOpen ? "translate-x-0" : "-translate-x-full"}
         `}
       >
-        {/* Brand */}
         <div className="flex h-16 items-center border-b border-slate-800 px-5">
           <Link href="/" className="flex items-center gap-2">
             <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-500 to-cyan-500 shadow-md shadow-emerald-500/40">
@@ -113,7 +109,6 @@ export function DashboardLayout({ children, type }: DashboardLayoutProps) {
           </Link>
         </div>
 
-        {/* User info */}
         <div className="border-b border-slate-800 px-5 py-3">
           <p className="text-[11px] uppercase tracking-[0.16em] text-slate-500">
             {type === "user" ? "User Account" : "Vendor Account"}
@@ -123,7 +118,6 @@ export function DashboardLayout({ children, type }: DashboardLayoutProps) {
           </p>
         </div>
 
-        {/* Nav */}
         <nav className="flex-1 space-y-1 overflow-y-auto px-3 py-4">
           {navItems.map((item) => {
             const isActive = pathname === item.href
@@ -154,7 +148,7 @@ export function DashboardLayout({ children, type }: DashboardLayoutProps) {
           })}
         </nav>
 
-        {/* Logout */}
+
         <div className="border-t border-slate-800 p-3">
           <Button
             variant="ghost"
@@ -167,7 +161,6 @@ export function DashboardLayout({ children, type }: DashboardLayoutProps) {
         </div>
       </aside>
 
-      {/* Sidebar overlay for mobile */}
       {sidebarOpen && (
         <div
           className="fixed inset-0 z-20 bg-black/50 backdrop-blur-sm lg:hidden"
@@ -175,9 +168,7 @@ export function DashboardLayout({ children, type }: DashboardLayoutProps) {
         />
       )}
 
-      {/* Main content */}
       <main className="min-h-screen pt-14 lg:pt-0 lg:pl-64">
-        {/* Top “sub-header” inside dashboard */}
         <div className="border-b border-slate-800 bg-slate-950/80 px-4 py-3 backdrop-blur-md hidden lg:flex items-center justify-between">
           <div>
             <p className="text-xs uppercase tracking-[0.16em] text-slate-500">
@@ -197,7 +188,6 @@ export function DashboardLayout({ children, type }: DashboardLayoutProps) {
 
         <div className="p-4 sm:p-6 lg:p-8">
           <div className="mx-auto max-w-6xl">
-            {/* subtle inner background card */}
             <div className="rounded-2xl border border-slate-800/80 bg-slate-950/60 p-4 sm:p-6 shadow-[0_18px_45px_rgba(0,0,0,0.65)]">
               {children}
             </div>
